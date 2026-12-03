@@ -26,12 +26,20 @@ analytics and gradually develop my skills in data engineering.
 | Programming | Python (fundamentals) |
 | Version Control | GitHub (learning) |
 
+
 ## Selected Projects
 
-- Sales Dashboard
-- Email Metrics Analysis
-- Netflix Content Strategy & Trends Dashboard
-- Web Traffic & User Session Analytics
+Educational projects developed as part of the Mate Academy Data Analytics program.
+
+| Project | Technologies | Focus |
+|---|---|---|
+| [Email & Account Performance Analysis](https://github.com/daniel-opiela/BigQuery-Email-Account-Analytics) | SQL, BigQuery, Looker Studio | Cloud analytics, CTEs, window functions |
+| [Pareto & ABC Analysis](https://github.com/daniel-opiela/Pareto-ABC-Analysis) | Google Sheets | Profit analysis, statistics, data quality |
+| [E-Commerce Sales Dashboard](https://github.com/daniel-opiela/Sales-Dashboard) | Tableau | Sales analysis, business KPIs |
+| [Email Marketing Metrics](https://github.com/daniel-opiela/Email-Metrics) | Tableau | Marketing analytics |
+| [Web Traffic & User Session Analytics](https://github.com/daniel-opiela/Web-Traffic-User-Session-Analytics-Dashboard) | Tableau | Web analytics, traffic segmentation |
+| [Netflix Content Strategy & Trends](https://github.com/daniel-opiela/Netflix-Content-Strategy-Trends-Dashboard.) | Tableau | Content analysis, trends |
+
 
 ## Education
 
